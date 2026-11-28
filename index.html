@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3a0716">
+<title>Muslima, sen mening eng go'zal baxtimsan ❤️</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+<div class="bg"></div>
+<div id="fx"></div>
+
+<!-- KIRISH -->
+<section id="intro">
+  <h1 class="i-name">Muslima...</h1>
+  <p class="i-text">Bugun senga kichkina bir sovg'am bor.</p>
+  <button id="openBtn" class="btn i-btn">Qalbimni och ❤️</button>
+</section>
+
+<!-- ASOSIY QISM -->
+<main id="main" hidden>
+  <header class="hero">
+    <h2 class="title rv">Muslima, sen mening eng go'zal baxtimsan ❤️</h2>
+    <div class="scroll rv">pastga suring ↓</div>
+  </header>
+
+  <p class="msg rv">Muslima, ba'zida senga qancha yaxshi ko'rishimni aytishga so'z topolmay qolaman.</p>
+  <p class="msg rv">Sen bilan oddiy kunlarim ham boshqacha chiroyli.</p>
+
+  <figure class="card rv"><div class="frame"><img src="images/photo1.jpg" alt="Muslima" loading="lazy"></div>
+    <figcaption>Eng go'zal lahzalarim sen bilan.</figcaption></figure>
+
+  <p class="msg rv">Charchagan kunlaringda yoningda bo'lib, seni tinglashni va kayfiyatingni ko'tarishni istayman.</p>
+  <p class="msg rv">Sen kulganingda, atrofimdagi hamma narsa yanada chiroyli bo'lib ketadi.</p>
+
+  <figure class="card rv"><div class="frame"><img src="images/photo2.jpg" alt="Rasm 2" loading="lazy"></div>
+    <figcaption>Baxt ba'zida shunchaki yonma-yon bo'lish.</figcaption></figure>
+
+  <p class="msg rv">Hayotda hamma narsa mukammal bo'lmasligi mumkin, lekin sen bilan birga bo'lish men uchun juda qadrli.</p>
+
+  <figure class="card rv"><div class="frame"><img src="images/photo3.jpg" alt="Muslima" loading="lazy"></div>
+    <figcaption>Sen bilan har bir xotira yuragimda.</figcaption></figure>
+
+  <p class="msg rv">Muslima, sen faqat sevgan insonim emas, balki hayotimdagi eng qadrli insonlardan birisan.</p>
+  <p class="msg rv">Mehring, sabring va g'amxo'rliging uchun senga juda minnatdorman.</p>
+
+  <figure class="card rv"><div class="frame"><img src="images/photo4.jpg" alt="Rasm 4" loading="lazy"></div>
+    <figcaption>Bu hikoyaning eng chiroyli qismi hali oldinda.</figcaption></figure>
+
+  <p class="msg rv">Muslima, bu kichkina saytni seni xursand qilish uchun, o'z qo'lim bilan tayyorladim.</p>
+
+  <!-- SOVG'A -->
+  <section class="gift rv">
+    <p class="hint">Sovg'ani bos, Muslima 🎁</p>
+    <button id="giftBox" class="box" aria-label="Sovg'a qutisi">
+      <span class="lid"></span><span class="body"></span><span class="ribbon"></span>
+    </button>
+    <div id="giftMsg" class="giftmsg">
+      <p>Muslima, bu sovg'aning eng qimmatli qismi — uni sen uchun yaratganim.</p>
+      <button id="sweetBtn" class="btn">Yana bir shirin gap ❤️</button>
+      <p id="sweet" class="sweet"></p>
+    </div>
+  </section>
+
+  <!-- YAKUN -->
+  <section class="final rv" id="final">
+    <div class="collage">
+      <img src="images/photo1.jpg" alt=""><img src="images/photo2.jpg" alt="">
+      <img src="images/photo3.jpg" alt=""><img src="images/photo4.jpg" alt="">
+    </div>
+    <p class="fmsg">Muslima, agar bugun kayfiyating biroz tushgan bo'lsa, shu kichkina sovg'am seni hech bo'lmasa bir oz xursand qilgan bo'lsin.</p>
+    <p class="fmsg">Sen men uchun juda qadrli insonsan.</p>
+    <p class="fmsg">Sening tabassumingni ko'rish — men uchun eng yoqimli baxtlardan biri.</p>
+    <p class="fmsg big">Seni juda yaxshi ko'raman. ❤️</p>
+    <button id="restart" class="btn">Yana bir bor ko'rish ❤️</button>
+  </section>
+  <div style="height:110px"></div>
+</main>
+
+<!-- MUSIQA -->
+<button id="musicPrompt" class="btn prompt" hidden>Muslima, bu qo'shiq faqat sen uchun 🎵</button>
+<audio id="audio" src="music.mp3" preload="auto" loop></audio>
+<div id="player" class="player" hidden>
+  <div class="disc" id="disc"></div>
+  <div class="pmid">
+    <div class="viz" id="viz"></div>
+    <div class="prog"><span id="cur">0:00</span><input id="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Qo'shiq vaqti"><span id="dur">0:00</span></div>
+  </div>
+  <button id="play" class="pbtn" aria-label="Ijro / pauza">▶</button>
+  <label class="vol">🔊<input id="vol" type="range" min="0" max="1" step="0.01" value="0.7" aria-label="Ovoz"></label>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
